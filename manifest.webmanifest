@@ -3,15 +3,27 @@
   "short_name": "管理局",
   "description": "履历库 / 计划中枢 / 运动 / 记账 一站式人生管理，纯本地存储，可离线使用。",
   "lang": "zh-CN",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./index.html",
+  "scope": ".",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#4f46e5",
   "theme_color": "#4f46e5",
   "icons": [
     {
-      "src": "/icon.svg",
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
